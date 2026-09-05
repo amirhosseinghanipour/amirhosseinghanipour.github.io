@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Software — Amirhossein Ghanipour Amirhandeh</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Systems software, developer tooling and applications by Amirhossein Ghanipour — mostly Rust, some Go and C.">
+<meta name="color-scheme" content="light dark">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Amirhossein Ghanipour Amirhandeh">
+<meta property="og:title" content="Software">
+<meta property="og:url" content="https://amirhosseinghanipour.github.io/software/">
+<meta property="og:image" content="https://avatars.githubusercontent.com/u/175010964?s=440&v=4">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://avatars.githubusercontent.com/u/175010964?s=440&v=4">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a0a0b" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://amirhosseinghanipour.github.io/software/">
+<link rel="icon" href="https://avatars.githubusercontent.com/u/175010964?s=64&v=4">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..800&display=swap">
+<link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="topbar__in">
+    <a class="wordmark" href="../">Amirhossein Ghanipour Amirhandeh</a>
+    <nav>
+      <a href="../">Index</a>
+      <a href="../research/">Research</a>
+      <a href="../statement/">Statement</a>
+      <a href="../software/" aria-current="page">Software</a>
+      <a href="../open-source/">Open Source</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="pagehead shell">
+    <span class="label">Engineering</span>
+    <h1>Software</h1>
+    <p>Things I&rsquo;ve built outside my research &mdash; systems software, developer tooling and a few applications. Mostly Rust, with some Go and C.</p>
+  </section>
+
+  <div class="shell">
+
+    <section class="section">
+      <h2 class="label"><span class="num">01</span> Systems</h2>
+      <div class="index">
+        <div class="row">
+          <span class="row__num">01</span>
+          <span><a class="row__name" href="https://github.com/amirhosseinghanipour/helix">helix</a><span class="row__meta">Rust</span></span>
+          <div class="row__body"><p class="row__desc">A version control system with security as a first-class design concern.</p></div>
+        </div>
+        <div class="row">
+          <span class="row__num">02</span>
+          <span><a class="row__name" href="https://github.com/amirhosseinghanipour/nonce">nonce</a><span class="row__meta">Go</span></span>
+          <div class="row__body"><p class="row__desc">An authentication Backend-as-a-Service.</p></div>
+        </div>
+        <div class="row">
+          <span class="row__num">03</span>
+          <span><a class="row__name" href="https://github.com/amirhosseinghanipour/xnap">xnap</a><span class="row__meta">Rust · Networking</span></span>
+          <div class="row__body"><p class="row__desc">Packet capture, flow tracking and policy enforcement. PCAP handling with DNS, TLS and HTTP decoding, and a query layer over captured flows.</p></div>
+        </div>
+        <div class="row">
+          <span class="row__num">04</span>
+          <span><a class="row__name" href="https://github.com/amirhosseinghanipour/python-gc">python-gc</a><span class="row__meta">Rust · Runtime</span></span>
+          <div class="row__body"><p class="row__desc">A Python garbage collector in Rust: reference counting with cycle detection.</p></div>
+        </div>
+        <div class="row">
+          <span class="row__num">05</span>
+          <span><a class="row__name" href="https://github.com/amirhosseinghanipour/ferris">ferris</a><span class="row__meta">Rust · Bare metal</span></span>
+          <div class="row__body"><p class="row__desc">A small operating system built from scratch — bootstrapping, memory management and interrupts.</p></div>
+        </div>
+        <div class="row">
+          <span class="row__num">06</span>
+          <span><a class="row__name" href="https://github.com/amirhosseinghanipour/dw">dw</a><span class="row__meta">Rust · CLI</span></span>
+          <div class="row__body"><p class="row__desc">A download accelerator: parallel segmented transfers with resumption.</p></div>
+        </div>
+        <div class="row">
+          <span class="row__num">07</span>
+          <span><a class="row__name" href="https://github.com/amirhosseinghanipour/fw">fw</a><span class="row__meta">Rust · Security</span></span>
+          <div class="row__body"><p class="row__desc">A forensic-grade file destruction utility for securely overwriting and deleting files and directories.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="label"><span class="num">02</span> Linux &amp; tooling</h2>
+      <div class="index">
+        <div class="row">
+          <span class="row__num">08</span>
+          <span><a class="row__name" href="https://github.com/amirhosseinghanipour/archelinux">Arche Linux</a><span class="row__meta">Shell · Distro</span></span>
+          <div class="row__body"><p class="row__desc">A minimal, lightweight, keyboard-driven distribution built on top of Arch Linux.</p></div>
+        </div>
+        <div class="row">
+          <span class="row__num">09</span>
+          <span><span class="row__name">Kernel &amp; drivers</span><span class="row__meta">C · Rust</span></span>
+          <div class="row__body"><p class="row__desc">Hardware Linux does not quite support yet: <a href="https://github.com/amirhosseinghanipour/brcmsmac-rust">brcmsmac-rust</a>, <a href="https://github.com/amirhosseinghanipour/bcm4313-wifi-linux">BCM4313 WiFi</a>, and an <a href="https://github.com/amirhosseinghanipour/alps-touchpad">ALPS touchpad patch</a> for the Dell Inspiron N5040.</p></div>
+        </div>
+        <div class="row">
+          <span class="row__num">10</span>
+          <span><a class="row__name" href="https://github.com/amirhosseinghanipour/texman">texman</a><span class="row__meta">Rust · crates.io</span></span>
+          <div class="row__body"><p class="row__desc">A package manager for LaTeX.</p></div>
+        </div>
+        <div class="row">
+          <span class="row__num">11</span>
+          <span><a class="row__name" href="https://github.com/amirhosseinghanipour/pyx">pyx</a><span class="row__meta">Rust</span></span>
+          <div class="row__body"><p class="row__desc">An alternative to pip for Python.</p></div>
+        </div>
+        <div class="row">
+          <span class="row__num">12</span>
+          <span><a class="row__name" href="https://github.com/amirhosseinghanipour/archlink">archlink</a><span class="row__meta">Rust</span></span>
+          <div class="row__body"><p class="row__desc">A pacman assistant.</p></div>
+        </div>
+        <div class="row">
+          <span class="row__num">13</span>
+          <span><a class="row__name" href="https://github.com/amirhosseinghanipour/copyfn">copyfn</a><span class="row__meta">Zsh</span></span>
+          <div class="row__body"><p class="row__desc">An Oh My Zsh plugin for copying filenames.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="label"><span class="num">03</span> Networking</h2>
+      <div class="index">
+        <div class="row">
+          <span class="row__num">14</span>
+          <span><a class="row__name" href="https://github.com/amirhosseinghanipour/nekogo">nekogo</a><span class="row__meta">Go</span></span>
+          <div class="row__body"><p class="row__desc">A cross-platform tunneling app, inspired by Nekoray.</p></div>
+        </div>
+        <div class="row">
+          <span class="row__num">15</span>
+          <span><a class="row__name" href="https://github.com/amirhosseinghanipour/proxide">proxide</a><span class="row__meta">JavaScript</span></span>
+          <div class="row__body"><p class="row__desc">A Chrome extension for managing proxies.</p></div>
+        </div>
+        <div class="row">
+          <span class="row__num">16</span>
+          <span><a class="row__name" href="https://github.com/amirhosseinghanipour/doh-proxy">doh-proxy</a><span class="row__meta">JavaScript · DNS</span></span>
+          <div class="row__body"><p class="row__desc">A DNS-over-HTTPS proxy.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="label"><span class="num">04</span> Applications</h2>
+      <div class="index">
+        <div class="row">
+          <span class="row__num">17</span>
+          <span><a class="row__name" href="https://github.com/amirhosseinghanipour/ClariFi">ClariFi</a><span class="row__meta">Web · Imaging</span></span>
+          <div class="row__body"><p class="row__desc">An open-source raw image engine for the web — RAW decoding and processing in the browser. <a href="https://clarifi-ten.vercel.app">Live demo</a>.</p></div>
+        </div>
+        <div class="row">
+          <span class="row__num">18</span>
+          <span><a class="row__name" href="https://github.com/amirhosseinghanipour/yapp">yapp</a><span class="row__meta">Dart · Flutter</span></span>
+          <div class="row__body"><p class="row__desc">An end-to-end encrypted messenger for Android.</p></div>
+        </div>
+        <div class="row">
+          <span class="row__num">19</span>
+          <span><a class="row__name" href="https://github.com/amirhosseinghanipour/botanicgoweb">botanic</a><span class="row__meta">Go · Svelte</span></span>
+          <div class="row__body"><p class="row__desc">An open-source LLM wrapper around the OpenRouter and Ollama APIs.</p></div>
+        </div>
+        <div class="row">
+          <span class="row__num">20</span>
+          <span><a class="row__name" href="https://github.com/amirhosseinghanipour/tymio">tymio</a><span class="row__meta">Dart · Flutter</span></span>
+          <div class="row__body"><p class="row__desc">An in/out board app for tracking who is around.</p></div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+</main>
+
+<footer class="foot">
+  <div class="shell foot__in">
+    <span>© 2026 Amirhossein Ghanipour Amirhandeh</span>
+    <nav>
+      <a href="https://orcid.org/0009-0001-0603-9796">ORCID</a>
+      <a href="https://github.com/amirhosseinghanipour">GitHub</a>
+      <a href="https://www.linkedin.com/in/amirhosseinghanipour/">LinkedIn</a>
+      <a href="https://crates.io/users/amirhosseinghanipour">crates.io</a>
+      <a href="https://twitter.com/v1ll3n9">Twitter</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

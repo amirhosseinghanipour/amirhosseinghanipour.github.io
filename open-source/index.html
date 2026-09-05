@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Open Source — Amirhossein Ghanipour Amirhandeh</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Published crates and open-source research tooling by Amirhossein Ghanipour.">
+<meta name="color-scheme" content="light dark">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Amirhossein Ghanipour Amirhandeh">
+<meta property="og:title" content="Open Source">
+<meta property="og:url" content="https://amirhosseinghanipour.github.io/open-source/">
+<meta property="og:image" content="https://avatars.githubusercontent.com/u/175010964?s=440&v=4">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://avatars.githubusercontent.com/u/175010964?s=440&v=4">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a0a0b" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://amirhosseinghanipour.github.io/open-source/">
+<link rel="icon" href="https://avatars.githubusercontent.com/u/175010964?s=64&v=4">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..800&display=swap">
+<link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="topbar__in">
+    <a class="wordmark" href="../">Amirhossein Ghanipour Amirhandeh</a>
+    <nav>
+      <a href="../">Index</a>
+      <a href="../research/">Research</a>
+      <a href="../statement/">Statement</a>
+      <a href="../software/">Software</a>
+      <a href="../open-source/" aria-current="page">Open Source</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="pagehead shell">
+    <span class="label">Released</span>
+    <h1>Open&nbsp;Source</h1>
+    <p>Packages I&rsquo;ve published for other people to use, and the bindings underneath them.</p>
+  </section>
+
+  <div class="shell">
+
+    <section class="section">
+      <h2 class="label"><span class="num">01</span> Crates</h2>
+      <div class="index">
+        <div class="row">
+          <span class="row__num">01</span>
+          <span><a class="row__name" href="https://crates.io/crates/dasp-rs">dasp-rs</a><span class="row__meta">v0.5.1 · Speech &amp; audio</span></span>
+          <div class="row__body"><p class="row__desc">A complete audio analysis stack in pure Rust, no system dependencies — roughly the ground librosa covers. Time–frequency transforms (STFT, constant-Q, variable-Q, reassigned spectrograms), spectral and MIR features, formant estimation and VAD, YIN and pYIN pitch tracking, DTW and Viterbi decoding, NMF, Griffin-Lim reconstruction, loudness weighting, harmonic–percussive separation, and extensive music and phonetics notation utilities. <a href="https://github.com/amirhosseinghanipour/dasp-rs">Source</a> · <a href="https://dasp-rs.vercel.app/">docs</a>.</p></div>
+        </div>
+        <div class="row">
+          <span class="row__num">02</span>
+          <span><a class="row__name" href="https://crates.io/crates/textgrid">textgrid</a><span class="row__meta">v0.1.0 · Annotation</span></span>
+          <div class="row__body"><p class="row__desc">Praat <code>.TextGrid</code> files from Rust — parsing, writing, manipulation and history tracking, so phonetic annotation tiers can be handled programmatically. <a href="https://github.com/amirhosseinghanipour/textgrid">Source</a>.</p></div>
+        </div>
+        <div class="row">
+          <span class="row__num">03</span>
+          <span><a class="row__name" href="https://crates.io/crates/texman">texman</a><span class="row__meta">v0.1.0 · Tooling</span></span>
+          <div class="row__body"><p class="row__desc">A package manager for LaTeX. <a href="https://github.com/amirhosseinghanipour/texman">Source</a>.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="label"><span class="num">02</span> Bindings</h2>
+      <div>
+        <p class="prose" style="margin-bottom:1.75rem">These are the bindings I use for training the sequence labellers, so that the Persian NLP work doesn&rsquo;t have to reimplement solved problems.</p>
+        <div class="index">
+          <div class="row">
+            <span class="row__num">04</span>
+            <span><a class="row__name" href="https://github.com/amirhosseinghanipour/crfsuite-rs">crfsuite-rs</a><span class="row__meta">Rust</span></span>
+            <div class="row__body"><p class="row__desc">Rust bindings to CRFsuite.</p></div>
+          </div>
+          <div class="row">
+            <span class="row__num">05</span>
+            <span><a class="row__name" href="https://github.com/amirhosseinghanipour/liblbfgs-sys">liblbfgs-sys</a><span class="row__meta">C · Rust</span></span>
+            <div class="row__body"><p class="row__desc">Low-level bindings to libLBFGS, the limited-memory BFGS optimiser.</p></div>
+          </div>
+          <div class="row">
+            <span class="row__num">06</span>
+            <span><a class="row__name" href="https://github.com/amirhosseinghanipour/cqdb-sys">cqdb-sys</a><span class="row__meta">C · Rust</span></span>
+            <div class="row__body"><p class="row__desc">Low-level bindings to the Constant Quark Database.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="label"><span class="num">03</span> Elsewhere</h2>
+      <div>
+        <div class="kv">
+          <div class="kv__row"><span class="kv__k">GitHub</span><span class="kv__v"><a href="https://github.com/amirhosseinghanipour">github.com/amirhosseinghanipour</a> — 70+ public repositories</span></div>
+          <div class="kv__row"><span class="kv__k">crates.io</span><span class="kv__v"><a href="https://crates.io/users/amirhosseinghanipour">crates.io/users/amirhosseinghanipour</a></span></div>
+          <div class="kv__row"><span class="kv__k">LinkedIn</span><span class="kv__v"><a href="https://www.linkedin.com/in/amirhosseinghanipour/">linkedin.com/in/amirhosseinghanipour</a></span></div>
+          <div class="kv__row"><span class="kv__k">Twitter</span><span class="kv__v"><a href="https://twitter.com/v1ll3n9">@v1ll3n9</a></span></div>
+          <div class="kv__row"><span class="kv__k">Email</span><span class="kv__v"><a href="mailto:amirhosseinghanipour@proton.me">amirhosseinghanipour@proton.me</a></span></div>
+          <div class="kv__row"><span class="kv__k">Email (general)</span><span class="kv__v"><a href="mailto:v1ll3n9@gmail.com">v1ll3n9@gmail.com</a></span></div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+</main>
+
+<footer class="foot">
+  <div class="shell foot__in">
+    <span>© 2026 Amirhossein Ghanipour Amirhandeh</span>
+    <nav>
+      <a href="https://orcid.org/0009-0001-0603-9796">ORCID</a>
+      <a href="https://github.com/amirhosseinghanipour">GitHub</a>
+      <a href="https://www.linkedin.com/in/amirhosseinghanipour/">LinkedIn</a>
+      <a href="https://crates.io/users/amirhosseinghanipour">crates.io</a>
+      <a href="https://twitter.com/v1ll3n9">Twitter</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

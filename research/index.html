@@ -4,233 +4,141 @@
 <meta charset="utf-8">
 <title>Research — Amirhossein Ghanipour Amirhandeh</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Research by Amirhossein Ghanipour Amirhandeh across NLP and speech: language model evaluation and construct validity, speech representation learning, prosody, and multimodal models.">
-<meta name="color-scheme" content="light dark">
+<meta name="description" content="Research projects by Amirhossein Ghanipour Amirhandeh: raw-waveform speaker recognition, learnable front-ends, audio forensics, Persian phonetics and forced alignment, clinical NLP evaluation. Results and code for each.">
+<meta name="color-scheme" content="light">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Amirhossein Ghanipour Amirhandeh">
-<meta property="og:title" content="Research">
+<meta property="og:title" content="Research — Amirhossein Ghanipour Amirhandeh">
+<meta property="og:description" content="Research projects by Amirhossein Ghanipour Amirhandeh: raw-waveform speaker recognition, learnable front-ends, audio forensics, Persian phonetics and forced alignment, clinical NLP evaluation. Results and code for each.">
 <meta property="og:url" content="https://amirhosseinghanipour.github.io/research/">
 <meta property="og:image" content="https://avatars.githubusercontent.com/u/175010964?s=440&v=4">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:image" content="https://avatars.githubusercontent.com/u/175010964?s=440&v=4">
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0a0a0b" media="(prefers-color-scheme: dark)">
-<meta name="citation_author" content="Ghanipour Amirhandeh, Amirhossein">
-<meta name="citation_author_orcid" content="0009-0001-0603-9796">
-<meta name="citation_title" content="Pronunciation Variation in Persian Read Speech and Its Effect on Forced Alignment">
-<meta name="citation_publication_date" content="2026">
-<meta name="citation_public_url" content="https://amirhosseinghanipour.github.io/research/">
+<meta name="theme-color" content="#ffffff">
 <link rel="canonical" href="https://amirhosseinghanipour.github.io/research/">
 <link rel="icon" href="https://avatars.githubusercontent.com/u/175010964?s=64&v=4">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="../assets/css/main.css">
 </head>
 <body>
-
 <a class="skip" href="#main">Skip to content</a>
-
-<header class="topbar">
-  <div class="topbar__in">
-    <a class="wordmark" href="../">Amirhossein Ghanipour Amirhandeh</a>
-    <nav>
-      <a href="../">Index</a>
-      <a href="../research/" aria-current="page">Research</a>
-      <a href="../statement/">Statement</a>
-      <a href="../software/">Software</a>
-      <a href="../open-source/">Open Source</a>
-    </nav>
+<div class="layout">
+<aside class="side">
+  <a class="side__photo" href="../"><img src="https://avatars.githubusercontent.com/u/175010964?s=440&v=4" width="440" height="440" alt="Amirhossein Ghanipour Amirhandeh"></a>
+  <h1 class="side__name"><a href="../">Amirhossein<br>Ghanipour Amirhandeh</a></h1>
+  <p class="side__role">Computational linguist &middot; speech &amp; audio ML<br>AI Engineer, Donget Digital</p>
+  <nav class="side__nav">
+<a href="../">Home</a>
+<a href="../research/" aria-current="page">Research</a>
+<a href="../publications/">Publications</a>
+<a href="../software/">Software</a>
+<a href="../cv/">CV</a>
+<a href="../statement/">Statement</a>
+  </nav>
+  <div class="side__links">
+    <a href="mailto:amirhosseinghanipour@proton.me">Email</a>
+    <a href="https://github.com/amirhosseinghanipour">GitHub</a>
+    <a href="https://orcid.org/0009-0001-0603-9796">ORCID</a>
+    <a href="https://www.linkedin.com/in/amirhosseinghanipour/">LinkedIn</a>
+    <a href="https://researchgate.net/profile/Amirhossein-Ghanipour-Amirhandeh/">ResearchGate</a>
+    <a href="https://crates.io/users/amirhosseinghanipour">crates.io</a>
   </div>
-</header>
+  <p class="side__status"><span>Seeking</span> a funded PhD position in speech &amp; NLP, from 2027.</p>
+</aside>
+<main id="main" class="main">
+<p class="lede-sm">Core interests: time-domain speech processing, end-to-end acoustic modelling, audio information forensics and speech representation learning. A question that runs through most of it is what a model has actually learned, and whether that survives a change of speaker, channel, language or domain. Each project below states its result and links the code that produces it.</p>
+<section class="sec">
+<h2>Speaker recognition and raw-waveform modelling</h2>
+<article class="proj" id="thesis">
+<h3>Speaker recognition in Persian spontaneous speech</h3>
+<p class="proj__meta">M.A. thesis, University of Isfahan, 2023–2026 &middot; advisor Homa Asadi, co-advisor Esfandiar Taheri</p>
+<p>How acoustic-phonetic and speaker-identity information are entangled in time-domain models (RawNet, SincNet) and in self-supervised representations (Wav2Vec 2.0), on continuous, spontaneous Persian. The thesis introduces <em>Speaker-Aware Attention Pooling</em>, which isolates identity-specific frames before aggregation.</p><p class='result'>99.58% closed-set accuracy on continuous Persian speech. Defended May 2026, summa cum laude.</p>
+</article>
+<article class="proj" id="voxceleb">
+<h3>Raw RWKV-7 for speaker verification on VoxCeleb1</h3>
+<p class="proj__meta">Independent, 2025–</p>
+<p>A benchmark of linear-recurrent (RWKV-7) architectures operating directly on the waveform, trained with an AAMSoftmax margin loss, against the standard VoxCeleb1 protocol.</p><p class='result'>EER 8.63%, minDCF 0.6274.</p>
+</article>
+<article class="proj" id="frontends">
+<h3>Learnable front-ends and their optimisation</h3>
+<p class="proj__meta">Manuscripts, 2026</p>
+<p>Three pieces on what sits between the waveform and the network. <em>Spectral Wasserstein gradient preconditioning</em> addresses the non-convex optimisation of frequency parameters in raw-waveform networks (under review, IEEE TASLP). <em>Monotonic analytic wavelet front-ends</em> adapt dynamically to non-stationary signals for speaker recognition (preprint). <em>rPCEN</em> gives per-channel energy normalisation a scale-equivariant, rapid-release form computed with parallel adjoint block scans (preprint).</p><p class="proj__links"><a href="https://doi.org/10.5281/zenodo.23320443">rPCEN DOI</a> <a href="https://doi.org/10.5281/zenodo.22900287">Wavelet DOI</a></p>
+</article>
+<article class="proj" id="forensics">
+<h3>Audio forensics and watermarking</h3>
+<p class="proj__meta">Manuscript in preparation, targeting IEEE TASLP</p>
+<p><em>Discrete RVQ audio watermarking via hierarchical residual injection</em>: embedding authenticity marks in the residual-vector-quantised codes of neural audio codecs, so that provenance survives the codec rather than being stripped by it.</p>
+</article>
+<article class="proj" id="l2">
+<h3>Speaker identity vs. L2 phonological errors</h3>
+<p class="proj__meta">Submitted to NLP4CALL 2026</p>
+<p>Adversarial disentanglement in raw-waveform architectures, so that a model of second-language pronunciation errors does not quietly become a model of who is speaking.</p>
+</article>
+</section>
 
-<main id="main">
+<section class="sec">
+<h2>Phonetics and forced alignment</h2>
+<article class="proj" id="pronvar">
+<h3>Persian pronunciation variation and forced alignment</h3>
+<p class="proj__meta">With Homa Asadi &middot; submitted to ICPhS 2027</p>
+<p>Is pronunciation variation in read Persian predictable, and does modelling it improve forced alignment? Six pronunciation lexicons (canonical, oracle, and phoneme-to-phone transducers: FST, logistic regression, BiLSTM) are evaluated with Montreal Forced Aligner against manual boundaries on a 24-speaker corpus with parallel phoneme and phone tiers.</p><p class="proj__links"><a href="https://github.com/amirhosseinghanipour/persian-pronunciation-variation">Code</a></p>
+</article>
+<article class="proj" id="telephone">
+<h3>What an analogue telephone line removes from Persian speech</h3>
+<p class="proj__meta">Study, 2026</p>
+<p>A channel-paired design: every utterance captured simultaneously by a studio microphone and over a landline, so any difference is the channel alone. Per-segment cue loss and phone identification across four channel conditions; a simulated narrowband channel does not stand in for a real line.</p><p class="proj__links"><a href="https://github.com/amirhosseinghanipour/persian-telephone-channel-effects">Code</a></p>
+</article>
+<article class="proj" id="timing">
+<h3>Which timing unit do speakers reproduce?</h3>
+<p class="proj__meta">Study, 2026</p>
+<p>Every speaker reads every sentence twice; cross-repetition variance decomposition over segment, C/V/CV/VV intervals, syllable, word and utterance tests which timing level is actually controlled, each against an aggregation baseline.</p><p class="proj__links"><a href="https://github.com/amirhosseinghanipour/persian-timing-unit-reproducibility">Code</a></p>
+</article>
+<article class="proj" id="rhythm">
+<h3>Rhythm measures and MFCC-based speaker recognition</h3>
+<p class="proj__meta">With Homa Asadi &middot; in preparation for Interspeech 2027</p>
+<p>Whether speech-rhythm measures add anything to MFCC features for speaker recognition in Persian read speech. Talker-stratified cross-validation, a machine-learning benchmark and a DNN comparison; the released code regenerates every figure from one command.</p><p class="proj__links"><a href="https://github.com/amirhosseinghanipour/rhythmic-measures">Code</a></p>
+</article>
+</section>
 
-  <section class="pagehead shell">
-    <span class="label">NLP · Speech · Multimodal</span>
-    <h1>Research</h1>
-    <p>What I work on across NLP and speech, what is current in those areas, and the studies I have released so far.</p>
-  </section>
+<section class="sec">
+<h2>Evaluation and clinical NLP</h2>
+<article class="proj" id="parhaf">
+<h3>Open baselines and controls for conclusion extraction on PARHAF</h3>
+<p class="proj__meta">Sole author &middot; accepted, Building Commons for Clinical LLMs 2026 &middot; MIT</p>
+<p>PARHAF is an openly licensed corpus of human-authored French clinical reports with annotated subsets for seven use cases and no published baselines. This work provides the first open baselines for CU3, conclusion extraction, with the controls needed to interpret them.</p>
+<div class="scroll"><table>
+<thead><tr><th>System</th><th>char-F1</th><th>95% CI</th><th>Median</th></tr></thead>
+<tbody>
+<tr><td>whole_document <em>(control)</em></td><td>0.143</td><td>0.128–0.159</td><td>0.130</td></tr>
+<tr><td>BioMistral-7B <em>(best prompt)</em></td><td>0.457</td><td>0.376–0.537</td><td>0.273</td></tr>
+<tr><td>last400chars <em>(positional control)</em></td><td>0.572</td><td>0.520–0.623</td><td>0.628</td></tr>
+<tr><td>Rule: last cue, no heading</td><td>0.789</td><td>0.735–0.837</td><td>0.904</td></tr>
+<tr><td>Qwen2.5-7B-Instruct <em>(best prompt)</em></td><td>0.812</td><td>0.754–0.864</td><td>0.946</td></tr>
+<tr class="best"><td>Rule: last cue + heading</td><td>0.832</td><td>0.784–0.874</td><td>0.920</td></tr>
+</tbody></table></div>
+<p class="caption">108 manually curated evaluation documents; bootstrap CIs, 20,000 resamples.</p>
+<p>A positional control that returns the last 400 characters, knowing nothing of French or clinical text, scores 0.572. Qwen2.5-7B reaches 0.812 against the rule baseline's 0.832 (paired difference −0.020, 95% CI −0.067 to +0.027). Prompt choice moves BioMistral across 0.001–0.457, more than the gap between models, and an abstention option induces spurious abstention on 48% of documents for BioMistral and 22% for Qwen although every document has a conclusion. An audit of the gold spans found five that are exactly 11 characters long.</p>
+<p class="caveat">Limitations: n = 108, 81% hospitalisation reports, and the rule baselines were developed on the evaluation set, so 0.832 is optimistic; the embargoed CU3 test set is the venue for an unbiased figure.</p><p class="proj__links"><a href="https://github.com/amirhosseinghanipour/parhaf-cu3-baselines">Code</a> <a href="https://huggingface.co/datasets/HealthDataHub/PARHAF">Dataset</a></p>
+</article>
+<article class="proj" id="ssl">
+<h3>Self-supervised speech representations for on-device streaming ASR</h3>
+<p class="proj__meta">Technical report, 2026</p>
+<p>A survey of architectural paradigms, compression bottlenecks and open challenges in taking self-supervised speech models to low-resource languages and streaming inference on device.</p><p class="proj__links"><a href="https://doi.org/10.5281/zenodo.22871057">DOI</a></p>
+</article>
+</section>
 
-  <div class="shell">
+<section class="sec">
+<h2>Directions</h2>
+<p>Three things I would like to spend a PhD on, stated broadly because I would rather join a funded project than arrive with a thesis to defend. <b>What representations encode:</b> whether speaker, phone and prosodic structure are encoded in raw-waveform and self-supervised models, whether that is stable across speakers, channels and languages, and whether it corresponds to anything perceptually real. <b>Robustness under shift:</b> designs in which a confound (channel, generator, language, clinical site) can be isolated and measured rather than argued about. <b>Evaluation that holds up:</b> controls, degenerate baselines, paired comparisons, and the reporting around them. More in the <a href="../statement/">research statement</a>.</p>
+</section>
 
-    <section class="section">
-      <h2 class="label"><span class="num">01</span> Interests</h2>
-      <div class="prose">
-        <p>I work across NLP and speech in roughly equal measure. In language: large language models and how they adapt to new domains and languages, multilingual representation, and clinical and biomedical text. In speech: representation learning, prosody, recognition, and synthetic speech and its detection. Multimodal models sit between the two and have taken more of my attention lately.</p>
-        <p>A question that runs through most of it is what a model has actually learned, and whether that survives a change of domain, language or recording conditions. It is also why I end up doing a fair amount of evaluation work.</p>
-        <p>The studies below are the experimental groundwork. They use a manually segmented Persian read-speech corpus and a channel-paired telephone recording set as controlled test beds; the findings are methodological. Code and aggregate results for each are public.</p>
-      </div>
-    </section>
-
-    <section class="section">
-      <h2 class="label"><span class="num">02</span> Background</h2>
-      <div class="prose">
-        <p>The areas I follow, and what is current in each.</p>
-
-        <p><strong>Speech.</strong> Self-supervised speech representations (the wav2vec 2.0 / HuBERT line) and the speech language models built on them, in particular the shift to discrete speech tokens and the design of the tokenizers themselves — semantic versus acoustic tokens, prosody-aware tokenization, and the trade-off where continuous features still win for ASR and robustness while discrete tokens win on bitrate and phone-level tasks. Audio deepfake and spoofing detection around ASVspoof 5: self-supervised front-ends fine-tuned for spoof detection, frame-level supervision, and the open problem of generalising to generators unseen in training. Speech for health and for child and low-resource language communities, which are the themes Interspeech is foregrounding this year.</p>
-
-        <p><strong>NLP.</strong> Evaluation of large language models, which has moved from a methodological footnote to a research area of its own: construct validity — whether a benchmark measures the thing it names — benchmark saturation, training-data contamination — including translated-benchmark leakage that surface-form checks miss — and the limits of LLM-as-judge, which recent work finds can be reliable without being valid. The regulatory side matters here too: with the AI Act, demonstrating that an evaluation is sound is becoming a requirement rather than good practice, and the European Commission’s own review of benchmarking practice reads as a research agenda. Multilingual and low-resource modelling, where the gap is now as much about evaluation coverage as about model quality: low-resource languages are scored on one to three task types against fourteen for high-resource ones, and non-Latin scripts remain the hardest case. Small-data and cognitively plausible training (the BabyLM line, now multilingual), and language models for low-resource languages as a research community of its own.</p>
-
-        <p><strong>Machine learning.</strong> Test-time compute and reasoning models: spending inference compute on intermediate steps instead of scaling pre-training, and how that changes what an evaluation measures. Efficiency in architecture — hybrid attention / state-space models, sparse mixture-of-experts, linear-time attention — as pure scaling meets data exhaustion. Interpretability, and the statistics of evaluation: paired comparisons, confidence intervals and controls, which is where my own work sits.</p>
-      </div>
-    </section>
-
-    <section class="section">
-      <h2 class="label"><span class="num">03</span> Evaluation methodology</h2>
-      <div>
-        <div class="index">
-          <div class="row">
-            <span class="row__num">01</span>
-            <span><a class="row__name" href="https://github.com/amirhosseinghanipour/parhaf-cu3-baselines">Open Baselines and Controls for Conclusion Extraction on PARHAF (PARTAGES CU3)</a><span class="row__meta">2026 · Sole author · MIT</span></span>
-            <div class="row__body"><p class="row__desc">The PARTAGES consortium released <a href="https://huggingface.co/datasets/HealthDataHub/PARHAF">PARHAF</a> — an openly licensed corpus of human-authored French clinical reports for fictitious patients — with annotated subsets for seven clinical use cases and no published baselines. This provides the first open baselines for CU3, conclusion extraction, with the controls needed to interpret them.</p></div>
-          </div>
-        </div>
-
-        <div class="scroll" style="margin-top:2rem">
-          <table>
-            <thead><tr><th>System</th><th>char-F1</th><th>95% CI</th><th>Median</th></tr></thead>
-            <tbody>
-              <tr><td>whole_document <em>(control)</em></td><td>0.143</td><td>0.128–0.159</td><td>0.130</td></tr>
-              <tr><td>BioMistral-7B <em>(best prompt)</em></td><td>0.457</td><td>0.376–0.537</td><td>0.273</td></tr>
-              <tr><td>last400chars <em>(positional control)</em></td><td>0.572</td><td>0.520–0.623</td><td>0.628</td></tr>
-              <tr><td>Rule: first cue, no heading</td><td>0.647</td><td>0.574–0.714</td><td>0.817</td></tr>
-              <tr><td>Rule: last cue, no heading</td><td>0.789</td><td>0.735–0.837</td><td>0.904</td></tr>
-              <tr><td>Qwen2.5-7B-Instruct <em>(best prompt)</em></td><td>0.812</td><td>0.754–0.864</td><td>0.946</td></tr>
-              <tr class="best"><td>Rule: last cue + heading</td><td>0.832</td><td>0.784–0.874</td><td>0.920</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="caption">108 manually curated evaluation documents. Bootstrap confidence intervals, 20,000 resamples.</p>
-
-        <div class="prose" style="margin-top:2rem">
-          <p>A few things came out of it. Returning the last 400 characters of a document, with no knowledge of French, of clinical text, or of the task, scores 0.572; conclusions occupy a narrow positional band, with mean relative start position 0.887 (s.d. 0.063). Qwen2.5-7B-Instruct reaches 0.812 against the rule baseline's 0.832, a paired difference of −0.020 (95% CI −0.067, +0.027). Prompt variation moves Qwen across 0.651–0.812 and BioMistral across 0.001–0.457, so for BioMistral the prompt range exceeds the gap between models; an explicit abstention option induces spurious abstention on 48% of documents for BioMistral and 22% for Qwen, though every evaluation document contains a conclusion. BioMistral's deficit is largely instruction-following rather than domain knowledge — its token-F1 exceeds its character-F1 by 0.087–0.116, against −0.005 to +0.015 for Qwen.</p>
-          <p>I also audited the gold annotations, and found that five of the 108 spans were exactly 11 characters long, with the conclusion text sitting beneath them. A 400-character prediction against an 11-character gold span gives F1 = 0.054 no matter how correct it is.</p>
-          <p>Two implementation details mattered more than they look. Predictions are aligned back onto the source through an explicit normalised-to-original character index map; without it, whitespace collapsing shifts recovered offsets and systematically penalises every generative system. Generations falling below an overlap threshold score zero rather than being force-matched to the nearest passage, so paraphrase and fabrication are penalised rather than absorbed. Two protocol decisions left unspecified in the dataset documentation move scores materially: heading inclusion is worth +0.043 F1 (+0.033, +0.055), and taking the first rather than the last content-bearing cue costs 0.142.</p>
-          <p>The limitations are worth stating plainly: n = 108, and 81% of the evaluation set is hospitalisation reports. I developed the rule baselines against the same 108 documents I evaluate them on, so 0.832 is an optimistic estimate of held-out performance &mdash; the embargoed CU3 test set is the right venue for an unbiased figure. And two models, zero-shot and 4-bit quantised, don&rsquo;t support any general conclusion about biomedical adaptation.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <h2 class="label"><span class="num">04</span> Speech &amp; prosody</h2>
-      <div>
-        <div class="index">
-          <div class="row">
-            <span class="row__num">02</span>
-            <span><a class="row__name" href="https://github.com/amirhosseinghanipour/persian-pronunciation-variation">Pronunciation Variation in Persian Read Speech and Its Effect on Forced Alignment</a><span class="row__meta">Paper under review · 2026</span></span>
-            <div class="row__body"><p class="row__desc">How predictable is pronunciation variation in read Persian, and does modelling it help forced alignment? Six pronunciation lexicons — canonical, oracle, and model-generated from phoneme-to-phone transducers (FST, logistic regression, BiLSTM) — evaluated with Montreal Forced Aligner against manual boundaries on a 24-speaker corpus with parallel phoneme and phone tiers.</p></div>
-          </div>
-          <div class="row">
-            <span class="row__num">03</span>
-            <span><a class="row__name" href="https://github.com/amirhosseinghanipour/persian-telephone-channel-effects">What an Analogue Telephone Line Removes from Persian Speech</a><span class="row__meta">Study · 2026</span></span>
-            <div class="row__body"><p class="row__desc">A channel-paired design: every utterance was captured simultaneously by a studio microphone and through a landline, so any difference between the two is the channel alone. Measures per-segment cue loss and phone identification across four channel conditions, and shows that a simulated narrowband channel does not stand in for a real line.</p></div>
-          </div>
-          <div class="row">
-            <span class="row__num">04</span>
-            <span><a class="row__name" href="https://github.com/amirhosseinghanipour/persian-timing-unit-reproducibility">Which Timing Unit Do Speakers Reproduce?</a><span class="row__meta">Study · 2026</span></span>
-            <div class="row__body"><p class="row__desc">Uses a corpus in which every speaker reads every sentence twice to test, rather than assume, which timing level is controlled. Cross-repetition variance decomposition over segment, C/V/CV/VV intervals, syllable, word and utterance, each compared against an aggregation baseline.</p></div>
-          </div>
-          <div class="row">
-            <span class="row__num">05</span>
-            <span><a class="row__name" href="https://github.com/amirhosseinghanipour/rhythmic-measures">Rhythmic Measures in Persian Read Speech Voice Style</a><span class="row__meta">Manuscript · with Homa Asadi</span></span>
-            <div class="row__body"><p class="row__desc">Rhythm and voice style in Persian read speech, from duration, intensity and MFCC feature tables. Utterance-level stratified cross-validation by talker, a machine-learning benchmark and a DNN comparison alongside the descriptive analysis. The released code is seeded across Python, NumPy, scikit-learn, t-SNE, UMAP, PCA and PyTorch, carries golden-corpus checksums, and regenerates the full manuscript figure set and results summary from one command.</p></div>
-          </div>
-          <div class="row">
-            <span class="row__num">06</span>
-            <span><a class="row__name" href="https://github.com/amirhosseinghanipour/dasp-rs">dasp-rs</a><span class="row__meta">v0.5.1 · Rust · crates.io</span></span>
-            <div class="row__body"><p class="row__desc">A complete audio analysis stack in pure Rust, no system dependencies — roughly the ground librosa covers. Time–frequency transforms (STFT, constant-Q, variable-Q, reassigned spectrograms), spectral and MIR features, formant estimation and VAD, YIN and pYIN pitch tracking, DTW and Viterbi decoding, NMF, Griffin-Lim reconstruction, loudness weighting, harmonic–percussive separation, and extensive music and phonetics notation utilities. <a href="https://dasp-rs.vercel.app/">Documentation</a>.</p></div>
-          </div>
-          <div class="row">
-            <span class="row__num">07</span>
-            <span><a class="row__name" href="https://github.com/amirhosseinghanipour/textgrid">textgrid</a><span class="row__meta">v0.1.0 · Rust · crates.io</span></span>
-            <div class="row__body"><p class="row__desc">Praat <code>.TextGrid</code> parsing, writing, manipulation and history tracking.</p></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <h2 class="label"><span class="num">05</span> Low-resource &amp; Persian NLP</h2>
-      <div>
-        <div class="index">
-          <div class="row">
-            <span class="row__num">08</span>
-            <span><a class="row__name" href="https://github.com/amirhosseinghanipour/rustam">rustam</a><span class="row__meta">Pipeline · Rust</span></span>
-            <div class="row__body"><p class="row__desc">Normalisation, informal-to-formal conversion with multi-candidate output, sentence and word tokenisation, lexicon-aware stemming, dictionary and conjugation-table lemmatisation, full verb conjugation, compound token splitting, and frequency-ranked spell correction. Readers for Bijankhan, Peykare, Hamshahri, Arman and NAAB; pluggable word and sentence embedding traits. POS tagging, chunking, NER and dependency parsing attach as feature-gated components.</p></div>
-          </div>
-          <div class="row">
-            <span class="row__num">09</span>
-            <span><a class="row__name" href="https://github.com/amirhosseinghanipour/crfrs">crfrs</a><span class="row__meta">Sequence labelling</span></span>
-            <div class="row__body"><p class="row__desc">A generic structured-perceptron sequence labeler with Viterbi decoding, used as the engine under the taggers below.</p></div>
-          </div>
-          <div class="row">
-            <span class="row__num">10</span>
-            <span><a class="row__name" href="https://github.com/amirhosseinghanipour/crftag">crftag</a><span class="row__meta">POS · Chunking</span></span>
-            <div class="row__body"><p class="row__desc">A CRF-based part-of-speech tagger and shallow parser for Persian.</p></div>
-          </div>
-          <div class="row">
-            <span class="row__num">11</span>
-            <span><a class="row__name" href="https://github.com/amirhosseinghanipour/nerrs">nerrs</a><span class="row__meta">Named entities</span></span>
-            <div class="row__body"><p class="row__desc">CRF-based named entity recognition for Persian.</p></div>
-          </div>
-          <div class="row">
-            <span class="row__num">12</span>
-            <span><a class="row__name" href="https://github.com/amirhosseinghanipour/arc-eager">arc-eager</a><span class="row__meta">Dependency parsing</span></span>
-            <div class="row__body"><p class="row__desc">An arc-eager transition-based dependency parser on the MaltParser feature template.</p></div>
-          </div>
-          <div class="row">
-            <span class="row__num">13</span>
-            <span><a class="row__name" href="https://github.com/amirhosseinghanipour/text-processing-in-rust">text-processing-in-rust</a><span class="row__meta">Preprocessing</span></span>
-            <div class="row__body"><p class="row__desc">Normalisation and tokenisation routines.</p></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <h2 class="label"><span class="num">06</span> Learning &amp; models</h2>
-      <div class="index">
-        <div class="row">
-          <span class="row__num">14</span>
-          <span><a class="row__name" href="https://github.com/amirhosseinghanipour/cranium">cranium</a><span class="row__meta">Neural networks · Rust</span></span>
-          <div class="row__body"><p class="row__desc">Feed-forward neural networks and a training loop in pure Rust, dependency-light and embedded-capable.</p></div>
-        </div>
-        <div class="row">
-          <span class="row__num">15</span>
-          <span><a class="row__name" href="https://github.com/amirhosseinghanipour/machine-learning">machine-learning</a><span class="row__meta">Reproducibility · Python</span></span>
-          <div class="row__body"><p class="row__desc">A packaged, reproducible experimental workflow for machine learning tasks.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <h2 class="label"><span class="num">07</span> Directions</h2>
-      <div class="prose">
-        <p>Where I would like to take this next, stated broadly &mdash; I am looking to join a funded project rather than pursue an agenda of my own.</p>
-        <p><strong>What representations encode.</strong> Speech and language models are trained on objectives that never mention most of the properties we then use them for. Whether those properties are encoded anyway, whether the encoding is stable across speakers, domains and languages, and whether it corresponds to anything perceptually or linguistically real, is testable and largely untested outside English.</p>
-        <p><strong>Robustness under domain shift.</strong> A change of channel, recording condition, generator, language or clinical site is where most systems quietly fail. Much of my experimental work has been building designs in which a confound can be isolated and measured rather than argued about, and that carries over to spoofing detection, multilingual adaptation and clinical deployment alike.</p>
-        <p><strong>Evaluation that holds up.</strong> Construct validity, contamination, degenerate baselines and controls, and the reporting conventions around them. This is now a research area in its own right, and in Europe it carries regulatory weight as well.</p>
-        <p><strong>Language technology for medicine</strong> is the application area I would most like to move further into. The PARHAF work above was a first step rather than a specialism.</p>
-        <p>I am applying for funded PhD positions in NLP and speech. There is more on what I am looking for in my <a href="../statement/">research statement</a>, or write to me at <a href="mailto:amirhosseinghanipour@proton.me">amirhosseinghanipour@proton.me</a>.</p>
-      </div>
-    </section>
-
-  </div>
-
-</main>
 
 <footer class="foot">
-  <div class="shell foot__in">
-    <span>© 2026 Amirhossein Ghanipour Amirhandeh</span>
-    <nav>
-      <a href="https://orcid.org/0009-0001-0603-9796">ORCID</a>
-      <a href="https://github.com/amirhosseinghanipour">GitHub</a>
-      <a href="https://www.linkedin.com/in/amirhosseinghanipour/">LinkedIn</a>
-      <a href="https://crates.io/users/amirhosseinghanipour">crates.io</a>
-    </nav>
-  </div>
+  <span>&copy; 2026 Amirhossein Ghanipour Amirhandeh</span>
+  <span>Last updated October 2026</span>
 </footer>
-
+</main>
+</div>
 </body>
 </html>

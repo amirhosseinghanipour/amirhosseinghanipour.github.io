@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <title>Software — Amirhossein Ghanipour Amirhandeh</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Research software by Amirhossein Ghanipour Amirhandeh: dasp-rs audio analysis in Rust, Persian NLP tooling, contributions to openai/harmony and uutils/coreutils.">
+<meta name="description" content="Research software by Amirhossein Ghanipour Amirhandeh: dasp-rs audio analysis in Rust, and NLP tooling.">
 <meta name="color-scheme" content="light">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Amirhossein Ghanipour Amirhandeh">
 <meta property="og:title" content="Software — Amirhossein Ghanipour Amirhandeh">
-<meta property="og:description" content="Research software by Amirhossein Ghanipour Amirhandeh: dasp-rs audio analysis in Rust, Persian NLP tooling, contributions to openai/harmony and uutils/coreutils.">
+<meta property="og:description" content="Research software by Amirhossein Ghanipour Amirhandeh: dasp-rs audio analysis in Rust, and NLP tooling.">
 <meta property="og:url" content="https://amirhosseinghanipour.github.io/software/">
 <meta property="og:image" content="https://avatars.githubusercontent.com/u/175010964?s=440&v=4">
 <meta name="twitter:card" content="summary">
@@ -27,7 +27,7 @@
 <aside class="side">
   <a class="side__photo" href="../"><img src="https://avatars.githubusercontent.com/u/175010964?s=440&v=4" width="440" height="440" alt="Amirhossein Ghanipour Amirhandeh"></a>
   <h1 class="side__name"><a href="../">Amirhossein<br>Ghanipour Amirhandeh</a></h1>
-  <p class="side__role">Computational linguist &middot; speech &amp; audio ML<br>AI Engineer, Donget Digital</p>
+  <p class="side__role">Speech technology &middot; audio ML<br>AI Engineer, Donget Digital</p>
   <nav class="side__nav">
 <a href="../">Home</a>
 <a href="../research/">Research</a>
@@ -47,20 +47,20 @@
   <p class="side__status"><span>Seeking</span> a funded PhD position in speech &amp; NLP, from 2027.</p>
 </aside>
 <main id="main" class="main">
-<p class="lede-sm">Twelve crates on <a href="https://crates.io/users/amirhosseinghanipour">crates.io</a> (around 6,000 downloads) and 70+ public repositories. The research tooling comes first; the systems work below it is what I do with the rest of my time.</p>
+<p class="lede-sm">Fourteen crates on <a href="https://crates.io/users/amirhosseinghanipour">crates.io</a> (6,500+ downloads). The research tooling comes first; the systems work below it is what I do with the rest of my time.</p>
 <section class="sec">
 <h2>Speech and audio</h2>
 <ul class='tools'>
-<li><a class="t__name" href="https://github.com/dasp-rs/dasp-rs">dasp-rs</a><span class="t__meta">Rust · crates.io · 1,600+ downloads</span><span class="t__desc">A complete audio analysis stack in pure Rust with no system dependencies, covering roughly the ground librosa does: STFT, constant-Q and variable-Q transforms, reassigned spectrograms, phase recovery, spectral and MIR features, formant estimation, VAD, YIN/pYIN pitch tracking, DTW and Viterbi decoding, NMF, Griffin-Lim, loudness weighting, harmonic–percussive separation, and phonetics notation utilities. <a href='https://dasp-rs.vercel.app/'>Documentation</a>.</span></li>
+<li><a class="t__name" href="https://github.com/dasp-rs/dasp-rs">dasp-rs</a><span class="t__meta">Rust · crates.io · 1,800+ downloads</span><span class="t__desc">A complete audio analysis stack in pure Rust with no system dependencies, covering roughly the ground librosa does: STFT, constant-Q and variable-Q transforms, reassigned spectrograms, phase recovery, spectral and MIR features, formant estimation, VAD, YIN/pYIN pitch tracking, DTW and Viterbi decoding, NMF, Griffin-Lim, loudness weighting, harmonic–percussive separation, and phonetics notation utilities. <a href='https://dasp-rs.vercel.app/'>Documentation</a>.</span></li>
 <li><a class="t__name" href="https://crates.io/crates/textgrid">textgrid</a><span class="t__meta">Rust · crates.io · 800+ downloads</span><span class="t__desc">Praat <code>.TextGrid</code> parsing, writing and manipulation with history tracking.</span></li>
 <li><a class="t__name" href="https://github.com/amirhosseinghanipour/cranium">cranium</a><span class="t__meta">Rust · no_std</span><span class="t__desc">Feed-forward neural networks and a training loop in pure, dependency-light Rust, usable on embedded targets.</span></li>
 </ul>
 </section>
 
 <section class="sec">
-<h2>Persian NLP</h2>
+<h2>NLP</h2>
 <ul class='tools'>
-<li><a class="t__name" href="https://github.com/amirhosseinghanipour/rustam">rustam</a><span class="t__meta">Rust · pipeline</span><span class="t__desc">Normalisation, informal-to-formal conversion, sentence and word tokenisation, lexicon-aware stemming, lemmatisation, full verb conjugation, compound splitting and spell correction; readers for Bijankhan, Peykare, Hamshahri, Arman and NAAB. Tagging, chunking, NER and parsing attach as feature-gated components.</span></li>
+<li><a class="t__name" href="https://github.com/amirhosseinghanipour/rustam">rustam</a><span class="t__meta">Rust · pipeline</span><span class="t__desc">Persian text processing: normalisation, informal-to-formal conversion, sentence and word tokenisation, lexicon-aware stemming, lemmatisation, full verb conjugation, compound splitting and spell correction; readers for Bijankhan, Peykare, Hamshahri, Arman and NAAB. Tagging, chunking, NER and parsing attach as feature-gated components.</span></li>
 <li><a class="t__name" href="https://github.com/amirhosseinghanipour/crfrs">crfrs · crftag · nerrs · arc-eager</a><span class="t__meta">Rust · sequence labelling</span><span class="t__desc">A structured-perceptron/CRF sequence labeller with Viterbi decoding, and on top of it a POS tagger and chunker, a named-entity recogniser, and an arc-eager dependency parser on the MaltParser feature template.</span></li>
 <li><a class="t__name" href="https://github.com/amirhosseinghanipour/crfsuite-rs">crfsuite-rs · liblbfgs-sys · cqdb-sys</a><span class="t__meta">Rust · bindings</span><span class="t__desc">Bindings to CRFsuite, libLBFGS and the Constant Quark Database, used to train the labellers above.</span></li>
 </ul>
@@ -69,9 +69,8 @@
 <section class="sec">
 <h2>Contributions to other projects</h2>
 <ul class='tools'>
-<li><a class="t__name" href="https://github.com/openai/harmony">openai/harmony</a><span class="t__meta">Rust · Python</span><span class="t__desc">OpenAI's gpt-oss tool-calling and response-format library: concurrency fixes, offline tokenizer loading, documentation.</span></li>
-<li><a class="t__name" href="https://github.com/openai/openai-python">openai/openai-python</a><span class="t__meta">Python</span><span class="t__desc">SDK features, streaming fixes and issue triage.</span></li>
-<li><a class="t__name" href="https://github.com/uutils/coreutils">uutils/coreutils</a><span class="t__meta">Rust</span><span class="t__desc">The Rust rewrite of GNU coreutils; merged patches.</span></li>
+<li><a class="t__name" href="https://github.com/openai/harmony">openai/harmony</a><span class="t__meta">Rust · Python</span><span class="t__desc">OpenAI's gpt-oss tool-calling and response-format library: small merged documentation and example fixes.</span></li>
+<li><a class="t__name" href="https://github.com/uutils/coreutils">uutils/coreutils</a><span class="t__meta">Rust</span><span class="t__desc">The Rust rewrite of GNU coreutils; small merged refactors.</span></li>
 </ul>
 </section>
 
@@ -83,7 +82,7 @@
 
 <footer class="foot">
   <span>&copy; 2026 Amirhossein Ghanipour Amirhandeh</span>
-  <span>Last updated October 2026</span>
+  <span>Last updated November 2026</span>
 </footer>
 </main>
 </div>

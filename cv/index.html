@@ -27,7 +27,7 @@
 <aside class="side">
   <a class="side__photo" href="../"><img src="https://avatars.githubusercontent.com/u/175010964?s=440&v=4" width="440" height="440" alt="Amirhossein Ghanipour Amirhandeh"></a>
   <h1 class="side__name"><a href="../">Amirhossein<br>Ghanipour Amirhandeh</a></h1>
-  <p class="side__role">Computational linguist &middot; speech &amp; audio ML<br>AI Engineer, Donget Digital</p>
+  <p class="side__role">Speech technology &middot; audio ML<br>AI Engineer, Donget Digital</p>
   <nav class="side__nav">
 <a href="../">Home</a>
 <a href="../research/">Research</a>
@@ -50,13 +50,13 @@
 <p class="lede-sm">Also available on request as a PDF. Phone number and referees are omitted here and supplied with applications.</p>
 <section class="sec">
 <h2>Research interests</h2>
-<p>Time-domain speech processing; end-to-end acoustic modelling; audio information forensics; speech representation learning; deep learning for audio and speech signals.</p>
+<p>Robust and trustworthy speech technology: speech deepfake detection and speaker recognition under domain shift, robust speech representations, and sound evaluation of speech systems.</p>
 </section>
 
 <section class="sec">
 <h2>Education</h2>
 <dl class="cvlist">
-<div><dt>2022 – 2026</dt><dd><b>M.A., Computational Linguistics</b><br><i>University of Isfahan, Isfahan, Iran</i><br>Thesis: <em>Speaker Recognition in Persian Spontaneous Speech using Deep Learning</em>. Defended May 2026, summa cum laude. Advisor: Prof. Homa Asadi; co-advisor: Dr. Esfandiar Taheri.</dd></div>
+<div><dt>2022 – 2026</dt><dd><b>M.A., Computational Linguistics</b><br><i>University of Isfahan, Isfahan, Iran</i><br>Thesis: <em>Speaker Recognition in Persian Spontaneous Speech using Deep Learning</em>. Defended May 2026; thesis awarded full marks. Advisor: Dr. Homa Asadi; co-advisor: Dr. Esfandiar Taheri.</dd></div>
 <div><dt>2019 – 2022</dt><dd><b>B.A., English Language and Literature</b><br><i>University of Qom, Qom, Iran</i></dd></div>
 </dl>
 </section>
@@ -64,24 +64,22 @@
 <section class="sec">
 <h2>Research experience</h2>
 <dl class="cvlist">
-<div><dt>2025 – present</dt><dd><b>Independent Audio ML Researcher</b><br><i>Self-directed research in time-domain audio and forensics</i><ul><li>Raw-waveform speaker recognition on VoxCeleb1 with a Raw RWKV-7 architecture and AAMSoftmax loss: 8.63% EER, minDCF 0.6274.</li><li>Manuscript on neural audio authenticity, <em>Discrete RVQ Audio Watermarking via Hierarchical Residual Injection</em>, targeting IEEE TASLP.</li><li>Open-source Rust crates for digital signal processing and systems-level AI infrastructure.</li></ul></dd></div>
-<div><dt>2023 – 2026</dt><dd><b>Research Assistant, Speech Processing</b><br><i>Computational Linguistics Group, University of Isfahan (Prof. Homa Asadi)</i><ul><li>Acoustic-phonetic and speaker-identity entanglement in time-domain models (RawNet, SincNet) and Wav2Vec 2.0 representations.</li><li>Speaker-Aware Attention Pooling: 99.58% closed-set accuracy on continuous Persian speech.</li><li>Pronunciation modelling, forced-alignment robustness and channel-degradation studies on a manually segmented Persian corpus.</li><li>Laboratory DSP infrastructure in Rust, including dasp-rs.</li></ul></dd></div>
+<div><dt>2025 – present</dt><dd><b>Independent Researcher, Speech and Audio</b><ul><li>Deepfake detection: unsupervised threshold calibration for spoofing detectors. On In-the-Wild, the half total error rate of a held-out detector (SSL-AASIST) fell from 38.8% to 11.2% (oracle threshold 11.0%); analysed its failure on an ASVspoof 2021 DF subset.</li><li>Telephone speech: simultaneous studio and landline recordings of 24 speakers. Phone identification accuracy fell from 0.517 to 0.377 with speaker-held-out folds; band-limiting alone explained 38% of the loss.</li><li>Clinical NLP: baselines and controls for a French clinical corpus. A positional control with no knowledge of the task (F1 0.572) outscored BioMistral-7B at its best prompt (0.457).</li></ul></dd></div>
+<div><dt>2023 – 2026</dt><dd><b>Research Assistant, Speech Processing</b><br><i>Computational Linguistics Group, University of Isfahan (Dr. Homa Asadi)</i><ul><li>Evaluation validity: a controlled study of protocol leakage in speaker identification on a 56-speaker spontaneous speech corpus (SincNet, RawNet2, RawNet3; six protocols, three seeds, 54 runs).</li><li>Pronunciation modelling: 2,507 manually segmented utterances from 24 speakers; a BiLSTM predicted 67.9% of surface forms at variable sites on held-out sentences, against 55.1% for canonical forms, with consequences for forced alignment.</li><li>Speaker representations: speaker and phonetic information in time-domain models (RawNet, SincNet) and Wav2Vec 2.0; a speaker-aware attention pooling layer.</li><li>Signal-processing tools in Rust, including dasp-rs.</li></ul></dd></div>
 </dl>
 </section>
 
 <section class="sec">
-<h2>Publications and preprints</h2>
+<h2>Publications and selected preprints</h2>
 <ol class="refs">
+<li>A. Ghanipour Amirhandeh. &ldquo;Adversarial Disentanglement of Speaker Identity and L2 Phonological Errors via Raw-Waveform Architectures.&rdquo; <em>NLP4CALL 2026, pp. 58&ndash;64</em>. <a href="https://aclanthology.org/2026.nlp4call-1.5/">ACL Anthology</a></li>
+<li>A. Ghanipour Amirhandeh. &ldquo;Open Baselines and Controls for Conclusion Extraction on PARHAF (PARTAGES CU3).&rdquo; <em>Poster, Building Commons for Clinical LLMs, Paris, 2026</em>. <a href="https://github.com/amirhosseinghanipour/parhaf-cu3-baselines">Code</a></li>
 <li>A. Ghanipour Amirhandeh, H. Asadi. &ldquo;Persian Pronunciation Variation: Predictability and Consequences for Forced Alignment.&rdquo; <em>Submitted to ICPhS 2027</em>. <a href="https://github.com/amirhosseinghanipour/persian-pronunciation-variation">Code</a></li>
-<li>A. Ghanipour Amirhandeh. &ldquo;Spectral Wasserstein Gradient Preconditioning for Non-Convex Frequency Optimization in Raw-Waveform Neural Networks.&rdquo; <em>Under review, IEEE Transactions on Audio, Speech and Language Processing</em>.</li>
-<li>A. Ghanipour Amirhandeh. &ldquo;Adversarial Disentanglement of Speaker Identity and L2 Phonological Errors via Raw-Waveform Architectures.&rdquo; <em>Submitted to NLP4CALL 2026</em>.</li>
-<li>A. Ghanipour Amirhandeh. &ldquo;Open Baselines and Controls for Conclusion Extraction on PARHAF (PARTAGES CU3).&rdquo; <em>Building Commons for Clinical LLMs International Conference, 2026</em>. <a href="https://github.com/amirhosseinghanipour/parhaf-cu3-baselines">Code</a></li>
+<li>A. Ghanipour Amirhandeh. &ldquo;Spectral Wasserstein Gradient Preconditioning for Non-Convex Frequency Optimization in Raw-Waveform Neural Networks.&rdquo; <em>Submitted to IEEE Transactions on Audio, Speech and Language Processing</em>.</li>
+<li>A. Ghanipour Amirhandeh. &ldquo;Recovering the In-the-Wild Threshold Gap of SSL-AASIST Without Labels.&rdquo; <em>Preprint, 2026</em>. <a href="https://doi.org/10.5281/zenodo.23523616">DOI</a> <a href="https://github.com/amirhosseinghanipour/recovering-without-labels">Code</a></li>
+<li>A. Ghanipour Amirhandeh. &ldquo;Codec-Invariant Audio Watermarking via Hierarchical Residual Injection.&rdquo; <em>Extended abstract, 2026</em>. <a href="https://doi.org/10.5281/zenodo.22917886">DOI</a></li>
 <li>A. Ghanipour Amirhandeh. &ldquo;rPCEN: Scale-Equivariant Rapid-Release Per-Channel Energy Normalization via Parallel Adjoint Block Scans.&rdquo; <em>Preprint, 2026</em>. <a href="https://doi.org/10.5281/zenodo.23320443">DOI</a></li>
-<li>A. Ghanipour Amirhandeh. &ldquo;Monotonic Analytic Wavelet Front-Ends with Dynamic Non-Stationary Adaptation for Raw-Waveform Speaker Recognition.&rdquo; <em>Preprint, 2026</em>. <a href="https://doi.org/10.5281/zenodo.22900287">DOI</a></li>
-<li>A. Ghanipour Amirhandeh. &ldquo;Self-Supervised Speech Representations for Low-Resource and On-Device Streaming ASR: Architectural Paradigms, Compression Bottlenecks, and Open Challenges.&rdquo; <em>Technical report, 2026</em>. <a href="https://doi.org/10.5281/zenodo.22871057">DOI</a></li>
 <li>H. Asadi, A. Ghanipour Amirhandeh. &ldquo;Evaluating the Contribution of Speech Rhythm Measures to MFCC-Based Speaker Recognition.&rdquo; <em>In preparation, targeting Interspeech 2027</em>. <a href="https://github.com/amirhosseinghanipour/rhythmic-measures">Code</a></li>
-<li>A. Ghanipour Amirhandeh. &ldquo;Discrete RVQ Audio Watermarking via Hierarchical Residual Injection.&rdquo; <em>Manuscript in preparation, targeting IEEE TASLP</em>.</li>
-<li>A. Ghanipour Amirhandeh. &ldquo;Speaker Recognition in Persian Spontaneous Speech using Deep Learning.&rdquo; <em>M.A. thesis, University of Isfahan, 2026 &middot; defended May 2026, summa cum laude</em>.</li>
 </ol>
 </section>
 
@@ -95,16 +93,18 @@
 
 <section class="sec">
 <h2>Open-source software</h2>
-<p>Twelve crates on crates.io (~6,000 downloads); 70+ public repositories. Contributions to OpenAI <code>harmony</code> and <code>openai-python</code> and to <code>uutils/coreutils</code>. Speech and NLP libraries in Rust: dasp-rs (1,600+ downloads), rustam, textgrid (800+), crfrs, crftag, nerrs, arc-eager, cranium. Details on the <a href="../software/">software</a> page.</p>
+<p>Author of 14 Rust crates on crates.io (6,500+ downloads): dasp-rs (1,800+), textgrid, rustam, crfrs, crftag, nerrs, arc-eager and others. Small merged fixes to OpenAI <code>harmony</code> and <code>uutils/coreutils</code>. Details on the <a href="../software/">software</a> page.</p>
 </section>
 
 <section class="sec">
 <h2>Technical skills</h2>
 <dl class="cvlist cvlist--tight">
 <div><dt>Programming</dt><dd>Python, Rust, Dart, SQL, Bash</dd></div>
-<div><dt>Deep learning</dt><dd>PyTorch; time-domain architectures (RawNet, SincNet, linear RNNs/RWKV); self-supervised speech models (Wav2Vec 2.0); vector quantisation (RVQ); margin-based losses (AAMSoftmax)</dd></div>
-<div><dt>Speech &amp; signal</dt><dd>Differentiable DSP, acoustic phonetics, speaker verification evaluation (EER, minDCF), forced alignment, continuous speech tokenisation</dd></div>
-<div><dt>Engineering</dt><dd>Linux (Arch), Git, Model Context Protocol, LSP integration, deep-learning pipeline design; React, Next.js, Django, Flutter, LaTeX</dd></div>
+<div><dt>Machine learning</dt><dd>PyTorch, self-supervised speech models (Wav2Vec 2.0), raw-waveform models, experiment design</dd></div>
+<div><dt>Speech</dt><dd>Speaker verification, anti-spoofing, forced alignment (MFA), Praat TextGrid, acoustic phonetics, EER/minDCF</dd></div>
+<div><dt>Statistics</dt><dd>Bootstrap confidence intervals, mixed-effects models, paired tests, multiple-comparison correction</dd></div>
+<div><dt>Engineering</dt><dd>Linux, Git, Flutter, LaTeX</dd></div>
+<div><dt>Languages</dt><dd>Persian (native); English (B.A. in English; working language in research and industry)</dd></div>
 </dl>
 </section>
 
@@ -119,7 +119,7 @@
 
 <footer class="foot">
   <span>&copy; 2026 Amirhossein Ghanipour Amirhandeh</span>
-  <span>Last updated October 2026</span>
+  <span>Last updated November 2026</span>
 </footer>
 </main>
 </div>

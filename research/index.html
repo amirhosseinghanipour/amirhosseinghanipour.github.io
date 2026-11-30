@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <title>Research — Amirhossein Ghanipour Amirhandeh</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Research projects by Amirhossein Ghanipour Amirhandeh: raw-waveform speaker recognition, learnable front-ends, audio forensics, Persian phonetics and forced alignment, clinical NLP evaluation. Results and code for each.">
+<meta name="description" content="Research projects by Amirhossein Ghanipour Amirhandeh: speech deepfake detection, speaker recognition, learnable front-ends, phonetics and forced alignment, and evaluation.">
 <meta name="color-scheme" content="light">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Amirhossein Ghanipour Amirhandeh">
 <meta property="og:title" content="Research — Amirhossein Ghanipour Amirhandeh">
-<meta property="og:description" content="Research projects by Amirhossein Ghanipour Amirhandeh: raw-waveform speaker recognition, learnable front-ends, audio forensics, Persian phonetics and forced alignment, clinical NLP evaluation. Results and code for each.">
+<meta property="og:description" content="Research projects by Amirhossein Ghanipour Amirhandeh: speech deepfake detection, speaker recognition, learnable front-ends, phonetics and forced alignment, and evaluation.">
 <meta property="og:url" content="https://amirhosseinghanipour.github.io/research/">
 <meta property="og:image" content="https://avatars.githubusercontent.com/u/175010964?s=440&v=4">
 <meta name="twitter:card" content="summary">
@@ -27,7 +27,7 @@
 <aside class="side">
   <a class="side__photo" href="../"><img src="https://avatars.githubusercontent.com/u/175010964?s=440&v=4" width="440" height="440" alt="Amirhossein Ghanipour Amirhandeh"></a>
   <h1 class="side__name"><a href="../">Amirhossein<br>Ghanipour Amirhandeh</a></h1>
-  <p class="side__role">Computational linguist &middot; speech &amp; audio ML<br>AI Engineer, Donget Digital</p>
+  <p class="side__role">Speech technology &middot; audio ML<br>AI Engineer, Donget Digital</p>
   <nav class="side__nav">
 <a href="../">Home</a>
 <a href="../research/" aria-current="page">Research</a>
@@ -47,47 +47,58 @@
   <p class="side__status"><span>Seeking</span> a funded PhD position in speech &amp; NLP, from 2027.</p>
 </aside>
 <main id="main" class="main">
-<p class="lede-sm">Core interests: time-domain speech processing, end-to-end acoustic modelling, audio information forensics and speech representation learning. A question that runs through most of it is what a model has actually learned, and whether that survives a change of speaker, channel, language or domain. Each project below states its result and links the code that produces it.</p>
+<p class="lede-sm">Core interests: speech deepfake detection and speaker recognition under domain shift, robust speech representations, and sound evaluation of speech systems. A question that runs through most of it is what a model has actually learned, and whether that survives a change of speaker, channel, language or domain. Code is linked where it is public.</p>
+<section class="sec">
+<h2>Deepfake detection and audio forensics</h2>
+<article class="proj" id="samc">
+<h3>Label-free threshold calibration for deepfake detectors</h3>
+<p class="proj__meta">Preprint, 2026</p>
+<p>A detector&rsquo;s threshold, fixed on labelled source data, can fail on new audio even when its ranking holds. This work splits the error into a ranking part and a threshold part, and estimates the target class prior without labels to recover the second.</p><p class='result'>Half total error rate of the held-out SSL-AASIST detector on In-the-Wild: 38.8% to 11.2% (oracle threshold 11.0%).</p>
+<p class="caveat">Limitations: the method does not transfer to the ASVspoof 2021 DF subset, where bona fide speech is rare; the held-out split is by detector, not by corpus.</p><p class="proj__links"><a href="https://doi.org/10.5281/zenodo.23523616">DOI</a> <a href="https://github.com/amirhosseinghanipour/recovering-without-labels">Code</a></p>
+</article>
+<article class="proj" id="forensics">
+<h3>Audio watermarking</h3>
+<p class="proj__meta">Extended abstract, 2026 &middot; full manuscript in preparation</p>
+<p>Embedding authenticity marks in the residual-vector-quantised codes of neural audio codecs, so that provenance survives the codec rather than being stripped by it.</p><p class="proj__links"><a href="https://doi.org/10.5281/zenodo.22917886">DOI</a></p>
+</article>
+</section>
+
 <section class="sec">
 <h2>Speaker recognition and raw-waveform modelling</h2>
 <article class="proj" id="thesis">
-<h3>Speaker recognition in Persian spontaneous speech</h3>
+<h3>Speaker recognition in spontaneous speech</h3>
 <p class="proj__meta">M.A. thesis, University of Isfahan, 2023–2026 &middot; advisor Homa Asadi, co-advisor Esfandiar Taheri</p>
-<p>How acoustic-phonetic and speaker-identity information are entangled in time-domain models (RawNet, SincNet) and in self-supervised representations (Wav2Vec 2.0), on continuous, spontaneous Persian. The thesis introduces <em>Speaker-Aware Attention Pooling</em>, which isolates identity-specific frames before aggregation.</p><p class='result'>99.58% closed-set accuracy on continuous Persian speech. Defended May 2026, summa cum laude.</p>
+<p>How acoustic-phonetic and speaker-identity information are entangled in time-domain models (RawNet, SincNet) and in self-supervised representations (Wav2Vec 2.0), on continuous, spontaneous speech. The thesis introduces <em>Speaker-Aware Attention Pooling</em>, which isolates identity-specific frames before aggregation.</p><p class='result'>Defended May 2026, awarded full marks.</p>
 </article>
-<article class="proj" id="voxceleb">
-<h3>Raw RWKV-7 for speaker verification on VoxCeleb1</h3>
-<p class="proj__meta">Independent, 2025–</p>
-<p>A benchmark of linear-recurrent (RWKV-7) architectures operating directly on the waveform, trained with an AAMSoftmax margin loss, against the standard VoxCeleb1 protocol.</p><p class='result'>EER 8.63%, minDCF 0.6274.</p>
+<article class="proj" id="leakage">
+<h3>Protocol leakage in speaker identification</h3>
+<p class="proj__meta">Study, 2026</p>
+<p>How much accuracy on a small, single-session corpus comes from the evaluation protocol rather than from generalisation? SincNet, RawNet2 and RawNet3 are trained under six partitioning protocols with three seeds each (54 runs) on 56 speakers of spontaneous speech.</p><p class="proj__links"><a href="https://github.com/amirhosseinghanipour/persian-spkid-protocol-leakage">Code</a></p>
 </article>
 <article class="proj" id="frontends">
 <h3>Learnable front-ends and their optimisation</h3>
 <p class="proj__meta">Manuscripts, 2026</p>
-<p>Three pieces on what sits between the waveform and the network. <em>Spectral Wasserstein gradient preconditioning</em> addresses the non-convex optimisation of frequency parameters in raw-waveform networks (under review, IEEE TASLP). <em>Monotonic analytic wavelet front-ends</em> adapt dynamically to non-stationary signals for speaker recognition (preprint). <em>rPCEN</em> gives per-channel energy normalisation a scale-equivariant, rapid-release form computed with parallel adjoint block scans (preprint).</p><p class="proj__links"><a href="https://doi.org/10.5281/zenodo.23320443">rPCEN DOI</a> <a href="https://doi.org/10.5281/zenodo.22900287">Wavelet DOI</a></p>
-</article>
-<article class="proj" id="forensics">
-<h3>Audio forensics and watermarking</h3>
-<p class="proj__meta">Manuscript in preparation, targeting IEEE TASLP</p>
-<p><em>Discrete RVQ audio watermarking via hierarchical residual injection</em>: embedding authenticity marks in the residual-vector-quantised codes of neural audio codecs, so that provenance survives the codec rather than being stripped by it.</p>
+<p>Two pieces on what sits between the waveform and the network. <em>Spectral Wasserstein gradient preconditioning</em> addresses the non-convex optimisation of frequency parameters in raw-waveform networks (under review, IEEE TASLP). <em>rPCEN</em> gives per-channel energy normalisation a scale-equivariant, rapid-release form computed with parallel adjoint block scans (preprint).</p><p class="proj__links"><a href="https://doi.org/10.5281/zenodo.23320443">rPCEN DOI</a></p>
 </article>
 <article class="proj" id="l2">
 <h3>Speaker identity vs. L2 phonological errors</h3>
-<p class="proj__meta">Submitted to NLP4CALL 2026</p>
+<p class="proj__meta">Published, NLP4CALL 2026, pp. 58&ndash;64</p>
 <p>Adversarial disentanglement in raw-waveform architectures, so that a model of second-language pronunciation errors does not quietly become a model of who is speaking.</p>
+<p class="caveat">Preliminary: four speakers, training losses only; held-out evaluation and a no-adversary baseline are still needed.</p><p class="proj__links"><a href="https://aclanthology.org/2026.nlp4call-1.5/">ACL Anthology</a></p>
 </article>
 </section>
 
 <section class="sec">
 <h2>Phonetics and forced alignment</h2>
 <article class="proj" id="pronvar">
-<h3>Persian pronunciation variation and forced alignment</h3>
+<h3>Pronunciation variation and forced alignment</h3>
 <p class="proj__meta">With Homa Asadi &middot; submitted to ICPhS 2027</p>
 <p>Is pronunciation variation in read Persian predictable, and does modelling it improve forced alignment? Six pronunciation lexicons (canonical, oracle, and phoneme-to-phone transducers: FST, logistic regression, BiLSTM) are evaluated with Montreal Forced Aligner against manual boundaries on a 24-speaker corpus with parallel phoneme and phone tiers.</p><p class="proj__links"><a href="https://github.com/amirhosseinghanipour/persian-pronunciation-variation">Code</a></p>
 </article>
 <article class="proj" id="telephone">
-<h3>What an analogue telephone line removes from Persian speech</h3>
+<h3>What an analogue telephone line removes from speech</h3>
 <p class="proj__meta">Study, 2026</p>
-<p>A channel-paired design: every utterance captured simultaneously by a studio microphone and over a landline, so any difference is the channel alone. Per-segment cue loss and phone identification across four channel conditions; a simulated narrowband channel does not stand in for a real line.</p><p class="proj__links"><a href="https://github.com/amirhosseinghanipour/persian-telephone-channel-effects">Code</a></p>
+<p>A channel-paired design on Persian read speech: every utterance captured simultaneously by a studio microphone and over a landline, so any difference is the channel alone. Per-segment cue loss and phone identification across four channel conditions; a simulated narrowband channel does not stand in for a real line.</p><p class="proj__links"><a href="https://github.com/amirhosseinghanipour/persian-telephone-channel-effects">Code</a></p>
 </article>
 <article class="proj" id="timing">
 <h3>Which timing unit do speakers reproduce?</h3>
@@ -105,7 +116,7 @@
 <h2>Evaluation and clinical NLP</h2>
 <article class="proj" id="parhaf">
 <h3>Open baselines and controls for conclusion extraction on PARHAF</h3>
-<p class="proj__meta">Sole author &middot; accepted, Building Commons for Clinical LLMs 2026 &middot; MIT</p>
+<p class="proj__meta">Sole author &middot; poster, Building Commons for Clinical LLMs 2026 &middot; MIT</p>
 <p>PARHAF is an openly licensed corpus of human-authored French clinical reports with annotated subsets for seven use cases and no published baselines. This work provides the first open baselines for CU3, conclusion extraction, with the controls needed to interpret them.</p>
 <div class="scroll"><table>
 <thead><tr><th>System</th><th>char-F1</th><th>95% CI</th><th>Median</th></tr></thead>
@@ -130,13 +141,13 @@
 
 <section class="sec">
 <h2>Directions</h2>
-<p>Three things I would like to spend a PhD on, stated broadly because I would rather join a funded project than arrive with a thesis to defend. <b>What representations encode:</b> whether speaker, phone and prosodic structure are encoded in raw-waveform and self-supervised models, whether that is stable across speakers, channels and languages, and whether it corresponds to anything perceptually real. <b>Robustness under shift:</b> designs in which a confound (channel, generator, language, clinical site) can be isolated and measured rather than argued about. <b>Evaluation that holds up:</b> controls, degenerate baselines, paired comparisons, and the reporting around them. More in the <a href="../statement/">research statement</a>.</p>
+<p>Three questions I would like to pursue in a PhD. <b>What representations encode:</b> whether speaker, phone and prosodic structure are encoded in raw-waveform and self-supervised models, whether that is stable across speakers, channels and languages, and whether it corresponds to anything perceptually real. <b>Robustness under shift:</b> designs in which a confound (channel, generator, language, clinical site) can be isolated and measured rather than argued about. <b>Evaluation that holds up:</b> controls, degenerate baselines, paired comparisons, and the reporting around them. More in the <a href="../statement/">research statement</a>.</p>
 </section>
 
 
 <footer class="foot">
   <span>&copy; 2026 Amirhossein Ghanipour Amirhandeh</span>
-  <span>Last updated October 2026</span>
+  <span>Last updated November 2026</span>
 </footer>
 </main>
 </div>
